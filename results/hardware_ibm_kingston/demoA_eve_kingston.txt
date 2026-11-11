@@ -1,0 +1,12 @@
+ibm_results.json           A1 f=1.0   train baseline=  2000  n(P_E<=1%): median=8.0  range=[7, 9]  warden fails in 0/20 splits
+ibm_results.json           A1 f=0.1   train baseline=  2000  n(P_E<=1%): median=456.0  range=[384, 2016]  warden fails in 0/20 splits
+ibm_results.json           A1 f=0.01  train baseline=  2000  n(P_E<=1%): median=90624.0  range=[41984, 466944]  warden fails in 12/20 splits
+ibm_results.json           A2 f=1.0   train baseline=  2000  n(P_E<=1%): median=6.0  range=[5, 7]  warden fails in 0/20 splits
+ibm_results.json           A2 f=0.1   train baseline=  2000  n(P_E<=1%): median=496.0  range=[448, 2432]  warden fails in 0/20 splits
+ibm_results.json           A2 f=0.01  train baseline=  2000  n(P_E<=1%): median=123904.0  range=[40960, 393216]  warden fails in 14/20 splits
+ibm_results_batch2.json    A1 f=1.0   train baseline= 10000  n(P_E<=1%): median=8.0  range=[7, 9]  warden fails in 0/20 splits
+ibm_results_batch2.json    A1 f=0.1   train baseline= 10000  n(P_E<=1%): median=412.0  range=[380, 656]  warden fails in 0/20 splits
+ibm_results_batch2.json    A1 f=0.01  train baseline= 10000  n(P_E<=1%): median=71680.0  range=[29184, 3145728]  warden fails in 6/20 splits
+ibm_results_batch2.json    A2 f=1.0   train baseline= 10000  n(P_E<=1%): median=5.0  range=[5, 6]  warden fails in 0/20 splits
+ibm_results_batch2.json    A2 f=0.1   train baseline= 10000  n(P_E<=1%): median=348.0  range=[312, 472]  warden fails in 0/20 splits
+ibm_results_batch2.json    A2 f=0.01  train baseline= 10000  n(P_E<=1%): median=52224.0  range=[21760, 589824]  warden fails in 9/20 splits

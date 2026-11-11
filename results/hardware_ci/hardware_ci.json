@@ -1,0 +1,170 @@
+[
+ {
+  "run": "kingston 11-10",
+  "metric": "repetition recovery",
+  "estimate": 0.9256875,
+  "lo": 0.9153734,
+  "hi": 0.9344375,
+  "chance": 0.25,
+  "circuits": 4
+ },
+ {
+  "run": "kingston 11-10",
+  "metric": "[[5,1,3]] recovery",
+  "estimate": 0.7867656,
+  "lo": 0.7795621,
+  "hi": 0.7941727,
+  "chance": 0.0625,
+  "circuits": 16
+ },
+ {
+  "run": "kingston 11-10",
+  "metric": "NEQR 4x4 fidelity",
+  "estimate": 0.06118849,
+  "lo": 0.05206308,
+  "hi": 0.06960987,
+  "chance": 0.0625,
+  "circuits": 2
+ },
+ {
+  "run": "kingston 11-10",
+  "metric": "NEQR 4x4 hidden bits",
+  "estimate": 0.5,
+  "lo": 0.375,
+  "hi": 0.59375,
+  "chance": 0.5,
+  "circuits": 2,
+  "bits": 32,
+  "exact_binomial_ci": [
+   0.318875,
+   0.681125
+  ],
+  "p_value_vs_chance": 1.0
+ },
+ {
+  "run": "kingston 11-11",
+  "metric": "repetition recovery",
+  "estimate": 0.9255313,
+  "lo": 0.9140609,
+  "hi": 0.9350961,
+  "chance": 0.25,
+  "circuits": 8
+ },
+ {
+  "run": "kingston 11-11",
+  "metric": "[[5,1,3]] recovery",
+  "estimate": 0.8103625,
+  "lo": 0.8038125,
+  "hi": 0.8168003,
+  "chance": 0.0625,
+  "circuits": 20
+ },
+ {
+  "run": "kingston 11-11",
+  "metric": "NEQR 4x4 fidelity",
+  "estimate": 0.06337212,
+  "lo": 0.05857883,
+  "hi": 0.06682884,
+  "chance": 0.0625,
+  "circuits": 4
+ },
+ {
+  "run": "kingston 11-11",
+  "metric": "NEQR 4x4 hidden bits",
+  "estimate": 0.484375,
+  "lo": 0.34375,
+  "hi": 0.625,
+  "chance": 0.5,
+  "circuits": 4,
+  "bits": 64,
+  "exact_binomial_ci": [
+   0.357502,
+   0.6127412
+  ],
+  "p_value_vs_chance": 0.9006532
+ },
+ {
+  "run": "fez 11-11",
+  "metric": "repetition recovery",
+  "estimate": 0.9244375,
+  "lo": 0.9136242,
+  "hi": 0.933625,
+  "chance": 0.25,
+  "circuits": 8
+ },
+ {
+  "run": "fez 11-11",
+  "metric": "[[5,1,3]] recovery",
+  "estimate": 0.6650625,
+  "lo": 0.6541737,
+  "hi": 0.6750897,
+  "chance": 0.0625,
+  "circuits": 20
+ },
+ {
+  "run": "fez 11-11",
+  "metric": "NEQR 4x4 fidelity",
+  "estimate": 0.06231412,
+  "lo": 0.05606166,
+  "hi": 0.06646348,
+  "chance": 0.0625,
+  "circuits": 4
+ },
+ {
+  "run": "fez 11-11",
+  "metric": "NEQR 4x4 hidden bits",
+  "estimate": 0.484375,
+  "lo": 0.375,
+  "hi": 0.625,
+  "chance": 0.5,
+  "circuits": 4,
+  "bits": 64,
+  "exact_binomial_ci": [
+   0.357502,
+   0.6127412
+  ],
+  "p_value_vs_chance": 0.9006532
+ },
+ {
+  "run": "marrakesh 11-11",
+  "metric": "repetition recovery",
+  "estimate": 0.9482813,
+  "lo": 0.9405,
+  "hi": 0.9552188,
+  "chance": 0.25,
+  "circuits": 8
+ },
+ {
+  "run": "marrakesh 11-11",
+  "metric": "[[5,1,3]] recovery",
+  "estimate": 0.575875,
+  "lo": 0.5688866,
+  "hi": 0.5830637,
+  "chance": 0.0625,
+  "circuits": 20
+ },
+ {
+  "run": "marrakesh 11-11",
+  "metric": "NEQR 4x4 fidelity",
+  "estimate": 0.0585657,
+  "lo": 0.05283624,
+  "hi": 0.06273309,
+  "chance": 0.0625,
+  "circuits": 4
+ },
+ {
+  "run": "marrakesh 11-11",
+  "metric": "NEQR 4x4 hidden bits",
+  "estimate": 0.546875,
+  "lo": 0.421875,
+  "hi": 0.640625,
+  "chance": 0.5,
+  "circuits": 4,
+  "bits": 64,
+  "exact_binomial_ci": [
+   0.4174763,
+   0.6717929
+  ],
+  "p_value_vs_chance": 0.5323088
+ }
+]

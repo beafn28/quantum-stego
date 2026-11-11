@@ -1,0 +1,14 @@
+== REAL HARDWARE ibm_marrakesh | shots=4000 ==
+
+[raw] job=dbq488gou4as73cuiag0 usage=96  readout P(1|0),P(0|1) mean=0.0239,0.0240
+Experiment A (P[correct syndrome] = P[message recovered in 1 shot])
+  A1: depth=21 2q=12  raw=0.9483 (min 0.9295)  mitigated=0.9554
+  A2: depth=105 2q=59  raw=0.5759 (min 0.5493)  mitigated=0.6090
+Experiment B (NEQR-LSB): pos,gray | depth 2q | fid raw -> mitig | msg_acc | pix_acc
+   2px q=2 |      6     1 | 0.978 -> 0.993 | 1.000 | 1.000
+   4px q=2 |    172    48 | 0.828 -> 0.858 | 1.000 | 1.000
+   4px q=4 |    349   104 | 0.504 -> 0.531 | 1.000 | 1.000
+   4px q=8 |    590   204 | 0.165 -> 0.199 | 1.000 | 0.750
+   8px q=4 |   1220   389 | 0.133 -> 0.139 | 0.667 | 0.250
+   8px q=8 |   2330   841 | 0.006 -> 0.006 | 0.667 | 0.062
+  16px q=4 |   4022  1661 | 0.059 -> 0.057 | 0.547 | 0.078

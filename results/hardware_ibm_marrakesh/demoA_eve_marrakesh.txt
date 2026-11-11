@@ -1,0 +1,6 @@
+ibm_results_marrakesh.json A1 f=1.0   train baseline= 10000  n(P_E<=1%): median=7.0  range=[7, 8]  warden fails in 0/20 splits
+ibm_results_marrakesh.json A1 f=0.1   train baseline= 10000  n(P_E<=1%): median=302.0  range=[288, 440]  warden fails in 0/20 splits
+ibm_results_marrakesh.json A1 f=0.01  train baseline= 10000  n(P_E<=1%): median=49408.0  range=[19200, 3473408]  warden fails in 2/20 splits
+ibm_results_marrakesh.json A2 f=1.0   train baseline= 10000  n(P_E<=1%): median=10.0  range=[10, 11]  warden fails in 0/20 splits
+ibm_results_marrakesh.json A2 f=0.1   train baseline= 10000  n(P_E<=1%): median=1032.0  range=[912, 1664]  warden fails in 0/20 splits
+ibm_results_marrakesh.json A2 f=0.01  train baseline= 10000  n(P_E<=1%): median=274432.0  range=[83968, 2850816]  warden fails in 11/20 splits

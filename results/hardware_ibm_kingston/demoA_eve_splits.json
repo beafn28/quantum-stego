@@ -1,0 +1,122 @@
+[
+ {
+  "file": "ibm_results.json",
+  "demo": "A1",
+  "f": 1.0,
+  "train_baseline_shots": 2000,
+  "fails": 0,
+  "median": 8.0,
+  "min": 7,
+  "max": 9
+ },
+ {
+  "file": "ibm_results.json",
+  "demo": "A1",
+  "f": 0.1,
+  "train_baseline_shots": 2000,
+  "fails": 0,
+  "median": 456.0,
+  "min": 384,
+  "max": 2016
+ },
+ {
+  "file": "ibm_results.json",
+  "demo": "A1",
+  "f": 0.01,
+  "train_baseline_shots": 2000,
+  "fails": 12,
+  "median": 90624.0,
+  "min": 41984,
+  "max": 466944
+ },
+ {
+  "file": "ibm_results.json",
+  "demo": "A2",
+  "f": 1.0,
+  "train_baseline_shots": 2000,
+  "fails": 0,
+  "median": 6.0,
+  "min": 5,
+  "max": 7
+ },
+ {
+  "file": "ibm_results.json",
+  "demo": "A2",
+  "f": 0.1,
+  "train_baseline_shots": 2000,
+  "fails": 0,
+  "median": 496.0,
+  "min": 448,
+  "max": 2432
+ },
+ {
+  "file": "ibm_results.json",
+  "demo": "A2",
+  "f": 0.01,
+  "train_baseline_shots": 2000,
+  "fails": 14,
+  "median": 123904.0,
+  "min": 40960,
+  "max": 393216
+ },
+ {
+  "file": "ibm_results_batch2.json",
+  "demo": "A1",
+  "f": 1.0,
+  "train_baseline_shots": 10000,
+  "fails": 0,
+  "median": 8.0,
+  "min": 7,
+  "max": 9
+ },
+ {
+  "file": "ibm_results_batch2.json",
+  "demo": "A1",
+  "f": 0.1,
+  "train_baseline_shots": 10000,
+  "fails": 0,
+  "median": 412.0,
+  "min": 380,
+  "max": 656
+ },
+ {
+  "file": "ibm_results_batch2.json",
+  "demo": "A1",
+  "f": 0.01,
+  "train_baseline_shots": 10000,
+  "fails": 6,
+  "median": 71680.0,
+  "min": 29184,
+  "max": 3145728
+ },
+ {
+  "file": "ibm_results_batch2.json",
+  "demo": "A2",
+  "f": 1.0,
+  "train_baseline_shots": 10000,
+  "fails": 0,
+  "median": 5.0,
+  "min": 5,
+  "max": 6
+ },
+ {
+  "file": "ibm_results_batch2.json",
+  "demo": "A2",
+  "f": 0.1,
+  "train_baseline_shots": 10000,
+  "fails": 0,
+  "median": 348.0,
+  "min": 312,
+  "max": 472
+ },
+ {
+  "file": "ibm_results_batch2.json",
+  "demo": "A2",
+  "f": 0.01,
+  "train_baseline_shots": 10000,
+  "fails": 9,
+  "median": 52224.0,
+  "min": 21760,
+  "max": 589824
+ }
+]

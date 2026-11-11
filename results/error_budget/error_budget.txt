@@ -1,0 +1,16 @@
+Error budget of the all-zero-message circuits. The measured readout matrices (calibration circuits in each run) give the success probability
+that readout error alone would allow, prod_q P(0|0)_q over the measured qubits. The remainder is attributed to the circuit under a
+multiplicative model, success = readout x (1 - eps)^n2q, where eps absorbs every non-readout error per two-qubit gate (gate, idle, crosstalk).
+This is an effective figure, not a hardware gate error. 95% intervals: binomial resampling of the zero-message shots.
+
+run              code        qubits  n2q  measured  readout only   ratio  eps per 2q gate        95% interval
+kingston 11-10   repetition       2   12     0.935         0.998   0.938           0.0054   [0.0047, 0.0060]
+kingston 11-10   [[5,1,3]]        4   61     0.807         0.994   0.813           0.0034   [0.0032, 0.0036]
+kingston 11-11   repetition       2   12     0.936         0.999   0.936           0.0055   [0.0052, 0.0058]
+kingston 11-11   [[5,1,3]]        4   61     0.824         0.983   0.838           0.0029   [0.0028, 0.0030]
+fez 11-11        repetition       2   12     0.935         0.996   0.939           0.0053   [0.0050, 0.0056]
+fez 11-11        [[5,1,3]]        4   59     0.693         0.990   0.700           0.0060   [0.0059, 0.0062]
+marrakesh 11-11  repetition       2   12     0.955         0.995   0.960           0.0034   [0.0032, 0.0037]
+marrakesh 11-11  [[5,1,3]]        4   59     0.596         0.943   0.632           0.0077   [0.0075, 0.0079]
+
+Limits: independent-error model; the readout matrices were measured on the full device in the same job but not on the same shots; the zero-message circuit is assumed to return the all-zero syndrome ideally; the 2q-gate count is the transpiled one.

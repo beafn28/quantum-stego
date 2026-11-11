@@ -1,0 +1,27 @@
+== REAL HARDWARE ibm_kingston | shots=4000 ==
+
+[raw] job=dbpob88qtr0c738eojog usage=55  readout P(1|0),P(0|1) mean=0.0046,0.0145
+Experiment A (P[correct syndrome] = P[message recovered in 1 shot])
+  A1: depth=20 2q=12  raw=0.9257 (min 0.9115)  mitigated=0.9339
+  A2: depth=105 2q=61  raw=0.7868 (min 0.7658)  mitigated=0.8060
+Experiment B (NEQR-LSB): pos,gray | depth 2q | fid raw -> mitig | msg_acc | pix_acc
+   2px q=2 |      6     1 | 0.975 -> 0.984 | 1.000 | 1.000
+   4px q=2 |    251    72 | 0.841 -> 0.865 | 1.000 | 1.000
+   4px q=4 |    365   110 | 0.691 -> 0.726 | 1.000 | 1.000
+   4px q=8 |    605   213 | 0.393 -> 0.432 | 1.000 | 1.000
+   8px q=4 |   1360   448 | 0.281 -> 0.302 | 1.000 | 1.000
+   8px q=8 |   1974   719 | 0.037 -> 0.040 | 0.875 | 0.625
+  16px q=4 |   3776  1595 | 0.061 -> 0.061 | 0.500 | 0.062
+
+[dd] job=dbpocugou4as73cu0n60 usage=55  readout P(1|0),P(0|1) mean=0.0055,0.0146
+Experiment A (P[correct syndrome] = P[message recovered in 1 shot])
+  A1: depth=20 2q=12  raw=0.9361 (min 0.9220)  mitigated=0.9451
+  A2: depth=105 2q=61  raw=0.7517 (min 0.7390)  mitigated=0.7724
+Experiment B (NEQR-LSB): pos,gray | depth 2q | fid raw -> mitig | msg_acc | pix_acc
+   2px q=2 |      6     1 | 0.971 -> 0.980 | 1.000 | 1.000
+   4px q=2 |    251    72 | 0.827 -> 0.852 | 1.000 | 1.000
+   4px q=4 |    365   110 | 0.658 -> 0.693 | 1.000 | 1.000
+   4px q=8 |    605   213 | 0.351 -> 0.388 | 1.000 | 1.000
+   8px q=4 |   1360   448 | 0.289 -> 0.312 | 1.000 | 1.000
+   8px q=8 |   1974   719 | 0.064 -> 0.069 | 0.938 | 1.000
+  16px q=4 |   3776  1595 | 0.069 -> 0.070 | 0.469 | 0.094

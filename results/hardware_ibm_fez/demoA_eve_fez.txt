@@ -1,0 +1,6 @@
+ibm_results_fez.json       A1 f=1.0   train baseline= 10000  n(P_E<=1%): median=8.0  range=[7, 9]  warden fails in 0/20 splits
+ibm_results_fez.json       A1 f=0.1   train baseline= 10000  n(P_E<=1%): median=408.0  range=[384, 520]  warden fails in 0/20 splits
+ibm_results_fez.json       A1 f=0.01  train baseline= 10000  n(P_E<=1%): median=74240.0  range=[28160, 1097728]  warden fails in 6/20 splits
+ibm_results_fez.json       A2 f=1.0   train baseline= 10000  n(P_E<=1%): median=8.5  range=[8, 9]  warden fails in 0/20 splits
+ibm_results_fez.json       A2 f=0.1   train baseline= 10000  n(P_E<=1%): median=756.0  range=[688, 1424]  warden fails in 0/20 splits
+ibm_results_fez.json       A2 f=0.01  train baseline= 10000  n(P_E<=1%): median=64512.0  range=[57344, 565248]  warden fails in 11/20 splits

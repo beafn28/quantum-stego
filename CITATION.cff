@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "quantum-stego: code, raw data and demos for 'Does Quantum Help or Hurt Steganography?'"
+type: software
+authors:
+  - family-names: "Fresno Naumova"
+    given-names: "B."
+repository-code: "https://github.com/beafn28/quantum-stego"
+license: MIT

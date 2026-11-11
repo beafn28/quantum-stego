@@ -1,0 +1,44 @@
+2000 BOSSbase images (1000 train / 1000 test). Rates (bpp): X25519=0.0097, RSA-2048=0.0165, ML-KEM-768=0.0419, Hybrid+ML-DSA-65=0.1439
+  cover: (2000, 12753) in 122s, mean pixel change 0.000%
+  LSBR_X25519: (2000, 12753) in 133s, mean pixel change 0.485%
+LSBR  X25519             alpha=0.0097 bpp  P_E(SRMQ1+ensemble)=0.292 (FA 0.313, MD 0.272)  P_E(WS)=0.260  [47s]
+  LSBR_RSA-2048: (2000, 12753) in 132s, mean pixel change 0.827%
+LSBR  RSA-2048           alpha=0.0165 bpp  P_E(SRMQ1+ensemble)=0.239 (FA 0.254, MD 0.224)  P_E(WS)=0.166  [24s]
+  LSBR_ML-KEM-768: (2000, 12753) in 123s, mean pixel change 2.098%
+LSBR  ML-KEM-768         alpha=0.0419 bpp  P_E(SRMQ1+ensemble)=0.159 (FA 0.185, MD 0.132)  P_E(WS)=0.052  [40s]
+  LSBR_Hybrid+ML-DSA-65: (2000, 12753) in 122s, mean pixel change 7.195%
+LSBR  Hybrid+ML-DSA-65  alpha=0.1439 bpp  P_E(SRMQ1+ensemble)=0.072 (FA 0.094, MD 0.049)  P_E(WS)=0.003  [19s]
+  LSBM_X25519: (2000, 12753) in 104s, mean pixel change 0.485%
+LSBM  X25519             alpha=0.0097 bpp  P_E(SRMQ1+ensemble)=0.284 (FA 0.300, MD 0.268)  [73s]
+  LSBM_RSA-2048: (2000, 12753) in 104s, mean pixel change 0.827%
+LSBM  RSA-2048           alpha=0.0165 bpp  P_E(SRMQ1+ensemble)=0.231 (FA 0.242, MD 0.221)  [67s]
+  LSBM_ML-KEM-768: (2000, 12753) in 104s, mean pixel change 2.098%
+LSBM  ML-KEM-768         alpha=0.0419 bpp  P_E(SRMQ1+ensemble)=0.155 (FA 0.182, MD 0.129)  [22s]
+  LSBM_Hybrid+ML-DSA-65: (2000, 12753) in 102s, mean pixel change 7.195%
+LSBM  Hybrid+ML-DSA-65  alpha=0.1439 bpp  P_E(SRMQ1+ensemble)=0.069 (FA 0.087, MD 0.052)  [16s]
+  HILL_X25519: (2000, 12753) in 420s, mean pixel change 0.122%
+HILL  X25519             alpha=0.0097 bpp  P_E(SRMQ1+ensemble)=0.492 (FA 0.565, MD 0.419)  [32s]
+  HILL_RSA-2048: (2000, 12753) in 417s, mean pixel change 0.222%
+HILL  RSA-2048           alpha=0.0165 bpp  P_E(SRMQ1+ensemble)=0.494 (FA 0.531, MD 0.457)  [43s]
+  HILL_ML-KEM-768: (2000, 12753) in 423s, mean pixel change 0.629%
+HILL  ML-KEM-768         alpha=0.0419 bpp  P_E(SRMQ1+ensemble)=0.472 (FA 0.488, MD 0.456)  [101s]
+  HILL_Hybrid+ML-DSA-65: (2000, 12753) in 430s, mean pixel change 2.545%
+HILL  Hybrid+ML-DSA-65  alpha=0.1439 bpp  P_E(SRMQ1+ensemble)=0.424 (FA 0.446, MD 0.403)  [21s]
+DONE
+  SUNIWARD_0.4: (2000, 12753) in 498s, mean pixel change 7.390%
+S-UNIWARD 0.4 bpp: P_E=0.234 (FA 0.259, MD 0.210)
+  SUNIWARD_0.1: (2000, 12753) in 507s, mean pixel change 1.452%
+S-UNIWARD 0.1 bpp: P_E=0.420 (FA 0.440, MD 0.401)
+ 64x64  fixed rate 0.02 bpp           bits=      82  bpp=0.0200  AUC=0.669  P_E=0.432
+ 64x64  root: c*sqrt(N)              bits=     655  bpp=0.1600  AUC=0.900  P_E=0.153
+ 64x64  fixed ML-KEM (10,992 bits)    bits=   10992  bpp=1.0000  AUC=0.999  P_E=0.006
+128x128 fixed rate 0.02 bpp           bits=     328  bpp=0.0200  AUC=0.715  P_E=0.367
+128x128 root: c*sqrt(N)              bits=    1311  bpp=0.0800  AUC=0.912  P_E=0.141
+128x128 fixed ML-KEM (10,992 bits)    bits=   10992  bpp=0.6709  AUC=1.000  P_E=0.001
+256x256 fixed rate 0.02 bpp           bits=    1311  bpp=0.0200  AUC=0.805  P_E=0.261
+256x256 root: c*sqrt(N)              bits=    2621  bpp=0.0400  AUC=0.915  P_E=0.137
+256x256 fixed ML-KEM (10,992 bits)    bits=   10992  bpp=0.1677  AUC=0.998  P_E=0.009
+512x512 fixed rate 0.02 bpp           bits=    5243  bpp=0.0200  AUC=0.908  P_E=0.139
+512x512 root: c*sqrt(N)              bits=    5243  bpp=0.0200  AUC=0.908  P_E=0.139
+512x512 fixed ML-KEM (10,992 bits)    bits=   10992  bpp=0.0419  AUC=0.975  P_E=0.046
+BOSSbase_1.01.zip SHA-256 9823e888d4cfa36e94a58676416ea840de3edf1eb663f605451abae3ba8c8524

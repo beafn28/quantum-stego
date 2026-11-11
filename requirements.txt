@@ -1,0 +1,12 @@
+numpy>=2.0
+scipy>=1.13
+pillow>=10.0
+cryptography==50.0.1
+kyber-py==1.2.0
+dilithium-py==1.5.1
+conseal==2026.11
+sealwatch==2026.6
+qiskit==2.6.2
+qiskit-aer==0.18.2
+qiskit-ibm-runtime==0.52.0
+pytest>=8.0

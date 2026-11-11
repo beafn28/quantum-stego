@@ -1,0 +1,110 @@
+[
+ {
+  "size": 64,
+  "N": 4096,
+  "policy": "fixed rate 0.02 bpp",
+  "bits": 81.92,
+  "bpp": 0.02,
+  "AUC_WS": 0.6687436875,
+  "PE_WS": 0.43225
+ },
+ {
+  "size": 64,
+  "N": 4096,
+  "policy": "root: c*sqrt(N)",
+  "bits": 655.36,
+  "bpp": 0.16,
+  "AUC_WS": 0.900353125,
+  "PE_WS": 0.1535
+ },
+ {
+  "size": 64,
+  "N": 4096,
+  "policy": "fixed ML-KEM (10,992 bits)",
+  "bits": 10992.0,
+  "bpp": 1.0,
+  "AUC_WS": 0.9991079375,
+  "PE_WS": 0.00575
+ },
+ {
+  "size": 128,
+  "N": 16384,
+  "policy": "fixed rate 0.02 bpp",
+  "bits": 327.68,
+  "bpp": 0.02,
+  "AUC_WS": 0.714819625,
+  "PE_WS": 0.3675
+ },
+ {
+  "size": 128,
+  "N": 16384,
+  "policy": "root: c*sqrt(N)",
+  "bits": 1310.72,
+  "bpp": 0.08,
+  "AUC_WS": 0.91238175,
+  "PE_WS": 0.140875
+ },
+ {
+  "size": 128,
+  "N": 16384,
+  "policy": "fixed ML-KEM (10,992 bits)",
+  "bits": 10992.0,
+  "bpp": 0.6708984375,
+  "AUC_WS": 0.9999160625,
+  "PE_WS": 0.00125
+ },
+ {
+  "size": 256,
+  "N": 65536,
+  "policy": "fixed rate 0.02 bpp",
+  "bits": 1310.72,
+  "bpp": 0.02,
+  "AUC_WS": 0.8050978125,
+  "PE_WS": 0.261375
+ },
+ {
+  "size": 256,
+  "N": 65536,
+  "policy": "root: c*sqrt(N)",
+  "bits": 2621.44,
+  "bpp": 0.04,
+  "AUC_WS": 0.915163375,
+  "PE_WS": 0.136875
+ },
+ {
+  "size": 256,
+  "N": 65536,
+  "policy": "fixed ML-KEM (10,992 bits)",
+  "bits": 10992.0,
+  "bpp": 0.167724609375,
+  "AUC_WS": 0.9978776875,
+  "PE_WS": 0.009000000000000001
+ },
+ {
+  "size": 512,
+  "N": 262144,
+  "policy": "fixed rate 0.02 bpp",
+  "bits": 5242.88,
+  "bpp": 0.02,
+  "AUC_WS": 0.907736375,
+  "PE_WS": 0.139
+ },
+ {
+  "size": 512,
+  "N": 262144,
+  "policy": "root: c*sqrt(N)",
+  "bits": 5242.88,
+  "bpp": 0.02,
+  "AUC_WS": 0.907736375,
+  "PE_WS": 0.139
+ },
+ {
+  "size": 512,
+  "N": 262144,
+  "policy": "fixed ML-KEM (10,992 bits)",
+  "bits": 10992.0,
+  "bpp": 0.04193115234375,
+  "AUC_WS": 0.9746161875,
+  "PE_WS": 0.046
+ }
+]
